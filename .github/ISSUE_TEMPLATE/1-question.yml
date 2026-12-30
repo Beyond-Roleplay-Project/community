@@ -1,0 +1,20 @@
+name: Ask a question
+description: How something works, or how to do it
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Please leave out private parts of your story.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Which AI do you play in?
+      options: [Claude, ChatGPT, Grok, Another one, Not playing yet]
+    validations:
+      required: true

@@ -1,0 +1,42 @@
+name: Report a bug
+description: The character, a save or a command did something wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Do not attach your character files or an export.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Also say what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Which AI do you play in?
+      options: [Claude, ChatGPT, Grok, Another one]
+    validations:
+      required: true
+  - type: input
+    id: plan
+    attributes:
+      label: Plan and model
+      placeholder: "ChatGPT Plus, or Claude Pro with Sonnet"
+  - type: input
+    id: version
+    attributes:
+      label: Kit and version
+      description: It stands in line 2 of the file 0-rules.md in your project.
+      placeholder: "Bronze 0.17.0"
+  - type: dropdown
+    id: when
+    attributes:
+      label: When did it happen?
+      options: [During the setup, While playing, At ooc save, At ooc sleep, At ooc update, At an export or import, Somewhere else]
+  - type: textarea
+    id: lines
+    attributes:
+      label: A few lines from the chat
+      description: Only what shows the problem. Change names if you like.

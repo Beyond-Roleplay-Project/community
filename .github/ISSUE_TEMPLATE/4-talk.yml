@@ -1,0 +1,13 @@
+name: Start a talk
+description: Anything else about playing, such as tips, experiences or what you tried
+labels: ["talk"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Explicit scenes do not belong here.
+  - type: textarea
+    id: text
+    attributes:
+      label: What would you like to talk about?
+    validations:
+      required: true
